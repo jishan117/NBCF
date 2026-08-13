@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> NBCF </title>
+    <style>
+        body {
+            background-color: antiquewhite;
+            font-family: Arial, sans-serif;
+            margin: 10px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        /*  ফ্লেক্সবক্স স্টাইল */
+        div {
+            border: 1px solid #000;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 8px 0;
+            padding: 8px;
+            gap: 5px;
+        }
+
+        h3 {
+            margin: 0;
+            font-size: 14px;
+            flex: 1; /* নাম ও নম্বর সমান জায়গা নিবে */
+            word-break: break-word;
+        }
+
+        input {
+            width: 60px;
+            padding: 5px;
+            font-size: 14px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            text-align: center;
+        }
+
+        /* বাটন স্টাইল */
+        a {
+            display: inline-block;
+            text-align: center;
+            font-size: 14px;
+            height: 30px;
+            line-height: 30px;
+            width: 65px;
+            color: white;
+            text-decoration: none;
+            border: 2px solid white;
+            border-radius: 30px;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        /* Cash In (বেগুনি) */
+        .btn-in {
+            background-color: rgb(171, 15, 192);
+        }
+
+        /* Cash Out (কমলা) */
+        .btn-out {
+            background-color: rgb(211, 84, 0);
+        }
+
+        /* ক্লিক করার পর অ্যাক্টিভ কালার (সবুজ) */
+        .aa {
+            background-color: rgb(81, 247, 81) !important;
+            color: rgb(0, 0, 0) !important;
+            border: 1px solid rgb(0, 0, 0) !important;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>NAZMA BUILDING CONSTRACTION FIRM </h1>
+
+    <!-- ১ -->
+    <div>
+        <h3> 01332527901  <br> DSR 1</h3>
+        <input type="number" id="amt1" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01332527901', 'amt1', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01332527901', 'amt1', this)">Cash Out</a>
+    </div>
+
+    <!-- ২ -->
+    <div>
+        <h3> 01332527902 <br> DSR 2</h3>
+        <input type="number" id="amt2" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01332527902', 'amt2', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01332527902', 'amt2', this)">Cash Out</a>
+    </div>
+
+    <!-- ৩ -->
+    <div>
+        <h3> 01332527903 <br> DSR 3</h3>
+        <input type="number" id="amt3" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01332527903', 'amt3', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01332527903', 'amt3', this)">Cash Out</a>
+    </div>
+
+    <!-- ৪ -->
+    <div>
+        <h3> 01332527904 <br> DSR 4</h3>
+        <input type="number" id="amt4" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01332527904', 'amt4', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01332527904', 'amt4', this)">Cash Out</a>
+    </div>
+
+    <!-- ৫ -->
+    <div>
+        <h3> 01332527905 <br> DSR 5</h3>
+        <input type="number" id="amt5" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01332527905', 'amt5', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01332527905', 'amt5', this)">Cash Out</a>
+    </div>
+
+    <!-- ৬ -->
+    <div>
+        <h3> 01332527906 <br> DSR 6</h3>
+        <input type="number" id="amt6" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01332527906', 'amt6', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01332527906', 'amt6', this)">Cash Out</a>
+    </div>
+
+    <!-- ৭ -->
+    <div>
+        <h3> 01332527907 <br> DSR 7</h3>
+        <input type="number" id="amt7" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01332527907', 'amt7', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01332527907', 'amt7', this)">Cash Out</a>
+    </div>
+
+    <!-- ৮ -->
+    <div>
+        <h3> 01332527908 <br> DSR 8</h3>
+        <input type="number" id="amt8" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01332527908', 'amt8', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01332527908', 'amt8', this)">Cash Out</a>
+    </div>
+
+    <!-- ৯ -->
+    <div>
+        <h3> 01332527909 <br> DSR 9</h3>
+        <input type="number" id="amt9" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01332527909', 'amt9', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01332527909', 'amt9', this)">Cash Out</a>
+    </div>
+
+    <!-- ১০ -->
+    <div>
+        <h3> 01332527910 <br> DSR 10</h3>
+        <input type="number" id="amt10" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01332527910', 'amt10', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01332527910', 'amt10', this)">Cash Out</a>
+    </div>
+
+    <!-- ১১ -->
+    <div>
+        <h3> 01332527911 <br> DSR 11</h3>
+        <input type="number" id="amt11" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01332527911', 'amt11', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01332527911', 'amt11', this)">Cash Out</a>
+    </div>
+
+    <!-- ১২ -->
+    <div>
+        <h3> 01332527911 <br> DSR 12</h3>
+        <input type="number" id="amt12" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01332527911', 'amt12', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01332527911', 'amt12', this)">Cash Out</a>
+    </div>
+
+    <!-- ১৩ -->
+    <div>
+        <h3> 01332527913 <br> DSR 13</h3>
+        <input type="number" id="amt13" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01332527913', 'amt13', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01332527913', 'amt13', this)">Cash Out</a>
+    </div>
+
+    <!-- ১৪ -->
+    <div>
+        <h3> 01332527914 <br> DSR 14</h3>
+        <input type="number" id="amt14" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01332527914', 'amt14', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01332527914', 'amt14', this)">Cash Out</a>
+    </div>
+
+    <!-- ১৫ -->
+    <div>
+        <h3> 01332527915 <br> DSR 15</h3>
+        <input type="number" id="amt15" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01332527915', 'amt15', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01332527915', 'amt15', this)">Cash Out</a>
+    </div>
+
+    <!-- ১৬ -->
+    <div>
+        <h3> 01332527916 <br> DSR 16</h3>
+        <input type="number" id="amt16" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01332527916', 'amt16', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01332527916', 'amt16', this)">Cash Out</a>
+    </div>
+
+    <!-- ১৭ -->
+    <div>
+        <h3> 01332527917 <br> DSR 17</h3>
+        <input type="number" id="amt17" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01332527917', 'amt17', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01332527917', 'amt17', this)">Cash Out</a>
+    </div>
+
+    <!-- ১৮ -->
+    <div>
+        <h3> 01332527918 <br> DSR 18</h3>
+        <input type="number" id="amt18" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01332527918', 'amt18', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01332527918', 'amt18', this)">Cash Out</a>
+    </div>
+
+    <!-- ১৯ -->
+    <div>
+        <h3> 01352312373 <br> DSR 73</h3>
+        <input type="number" id="amt19" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01352312373', 'amt19', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01352312373', 'amt19', this)">Cash Out</a>
+    </div>
+
+    <!-- ২০ -->
+    <div>
+        <h3> 01352312374 <br> DSR 74</h3>
+        <input type="number" id="amt20" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01352312374', 'amt20', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01352312374', 'amt20', this)">Cash Out</a>
+    </div>
+
+    <!-- ২১ -->
+    <div>
+        <h3> 01352312375 <br> DSR 75</h3>
+        <input type="number" id="amt21" placeholder="টাকা">
+        <a class="btn-in" href="javascript:void(0)" onclick="sendPay('in', '01352312375', 'amt21', this)">Cash In</a>
+        <a class="btn-out" href="javascript:void(0)" onclick="sendPay('out', '01352312375', 'amt21', this)">Cash Out</a>
+    </div>
+
+    
+
+    
+    <script>
+        function sendPay(type, accountNumber, inputId, btnElement) {
+            let amount = document.getElementById(inputId).value;
+
+            if (amount === "" || amount === null) {
+                alert(" টাকার পরিমার লিখুন !");
+            } else {
+                btnElement.classList.add('aa');
+
+                let ussdCode = "";
+
+                if (type === 'in') {
+                    ussdCode = "tel:*322*1*" + accountNumber + "*" + amount + "*5757*0%23";
+                } else if (type === 'out') {
+                    ussdCode = "tel:*322*2*" + accountNumber + "*" + amount + "*0%23";
+                }
+
+                window.location.href = ussdCode;
+            }
+        }
+    </script>
+
+</body>
+</html>
